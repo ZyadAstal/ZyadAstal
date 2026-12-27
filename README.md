@@ -111,24 +111,44 @@ I focus on building reliable backend systems, developing RESTful APIs, and desig
 
 ## 💼 Experience
 
+### Full Stack Software Developer Intern — Avatar Information Technology
+
+**December 2026 – Present**
+
+- Participating in advanced full-stack software development training with AI integration.
+- Expanding practical knowledge of web, mobile, and backend application development.
+- Exploring AI-assisted development workflows and modern software engineering practices.
+- Developing practical skills through project-based learning and collaborative development.
+
 ### Flutter Developer Intern & Team Lead — Ajyal Association
 
-**September 2026 – Present**
+**September 2026 – December 2026**
 
-- Developing cross-platform mobile application features using Flutter and Dart.
-- Leading a five-member team throughout the training project lifecycle.
-- Coordinating task distribution, tracking progress, and facilitating team collaboration.
-- Contributing to technical decisions, application architecture, and project organization.
-- Collaborating with team members on feature implementation, code integration, and development workflows.
-- Supporting the team in resolving technical challenges and maintaining consistent development practices.
+- Developed cross-platform mobile application features using Flutter and Dart.
+- Led a five-member team throughout the training project lifecycle.
+- Coordinated task distribution, tracked progress, and facilitated team collaboration.
+- Contributed to technical decisions, application architecture, and project organization.
+- Collaborated with team members on feature implementation, code integration, and development workflows.
+- Supported the team in resolving technical challenges and maintaining consistent development practices.
+- Completed training in Community Initiatives Development and Management.
+- Developed skills in community needs assessment, initiative planning, teamwork, leadership, and practical problem-solving.
+- Gained experience connecting community challenges with sustainable and innovative solutions.
 
-### Backend Developer Intern — Taqat
+### Software Engineer — Taqat
 
 **July 2026 – October 2026**
 
-- Contributing to backend development and API implementation.
-- Working on server-side functionality and database-driven features.
-- Collaborating with the team to build and maintain application functionality.
+- Contributed to the development of software solutions with a primary focus on backend engineering and application architecture.
+- Designed and implemented server-side functionality using PHP and Laravel.
+- Developed RESTful APIs to support communication between different application components.
+- Worked on relational database design, data modeling, and application business logic.
+- Implemented request validation, authentication, and authorization mechanisms to ensure reliable and secure data handling.
+- Applied software engineering principles, including separation of concerns, modularity, and maintainable code organization.
+- Collaborated with cross-functional team members throughout the software development lifecycle.
+- Participated in technical discussions, problem-solving, and the integration of backend services with other application components.
+- Contributed to the development of Nashrati AI, an AI-assisted journalism platform designed to transform unstructured source material into organized editorial content.
+- Completed the CodeMap 2026 professional training program, consisting of 144 hours of practical software development and engineering activities.
+- Strengthened practical experience in collaborative development, project organization, and real-world software engineering workflows.
 
 ### Backend Developer — Webura
 
